@@ -19,7 +19,7 @@ if you got vegas pro 13 from the vegas archive in https://archive.org/details/ve
 the Folder should be in C:\Program Files\VEGAS\VEGAS Pro 13.0\
 once your there your gonna go to Script Menu.
 Your gonna see alot of cs files, your in the right folder!
-once you unzip the zip folder when your done downloading, your gonna put the cs script
+once you unzip the zip folder (if you download it as a zip) when your done downloading, your gonna put the cs script
 in C:\Program Files\VEGAS\VEGAS Pro 13.0\Script Menu\
 your done!
 
